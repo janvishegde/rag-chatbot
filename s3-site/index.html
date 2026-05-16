@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Static Site — AWS S3</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a5f 100%);
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+      color: #e2e8f0;
+    }
+    .card {
+      text-align: center;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 3rem 4rem;
+      backdrop-filter: blur(10px);
+    }
+    .badge { font-size: 3rem; margin-bottom: 1rem; }
+    h1 { font-size: 2rem; font-weight: 700; color: #7dd3fc; margin-bottom: 0.5rem; }
+    p  { color: #94a3b8; margin-top: 0.5rem; font-size: 1rem; }
+    .tag {
+      display: inline-block;
+      margin-top: 1.5rem;
+      background: #2563eb;
+      color: white;
+      padding: 0.4rem 1rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="badge">☁️</div>
+    <h1>Hello from AWS S3!</h1>
+    <p>This static website is hosted on Amazon S3.</p>
+    <p>Deployed as part of the DevOps Practical Assignment.</p>
+    <span class="tag">🪣 S3 Static Hosting — Active</span>
+  </div>
+</body>
+</html>
